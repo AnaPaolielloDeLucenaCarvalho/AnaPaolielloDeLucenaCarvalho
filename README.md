@@ -1,6 +1,6 @@
 # Hi there, I'm Ana Carvalho!
 
-I am a third-year Game Development student at [Howest DAE](https://www.digitalartsandentertainment.be/), specialising in **Gameplay and AI Programming**. I love writing code and tackling problems.
+I am a third-year Game Development student at [Howest DAE](https://www.digitalartsandentertainment.be/), specialising in **Gameplay and Game AI Programming**.
 
 🎓 **Currently:** In an Erasmus exchange semester in Skövde, Sweden.
 <br>
